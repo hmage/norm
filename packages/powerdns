@@ -8,7 +8,7 @@ depends_on libyamlcpp
 depends_on sqlite3 ## for libsqlite3
 depends_on curl ## libcurl needed for LUA records
 
-fetch_source https://downloads.powerdns.com/releases/pdns-5.1.5.tar.bz2 6b8ad599098eb1874dbc84d1be0125897968c66a
+fetch_source https://downloads.powerdns.com/releases/pdns-5.1.7.tar.bz2 a32f3831fd1ee7f75654c6579773b6fe6575556d
 
 CONFFLAGS=(
 --with-modules="gsqlite3 geoip pipe remote"
