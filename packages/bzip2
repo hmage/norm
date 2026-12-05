@@ -1,7 +1,7 @@
 #!/bin/bash
 
 fetch_source http://deb.debian.org/debian/pool/main/b/bzip2/bzip2_1.0.8.orig.tar.gz bf7badf7e248e0ecf465d33c2f5aeec774209227
-fetch_debian http://deb.debian.org/debian/pool/main/b/bzip2/bzip2_1.0.8-6.debian.tar.bz2 339a767cb2f05ec32402bae7269d98fd14413428
+fetch_debian http://deb.debian.org/debian/pool/main/b/bzip2/bzip2_1.0.8-7.debian.tar.bz2 221ccf48e47ffc08115e850b7bd6181b8ce287ee
 
 do_undebian
 pushd_src
