@@ -10,7 +10,7 @@ depends_on libpng  ## unclear what for
 depends_on libopusfile
 depends_on libopusenc
 
-fetch_source https://codeberg.org/sox_ng/sox_ng/releases/download/sox_ng-14.9.0/sox_ng-14.9.0.tar.gz e3caf7fe3f58d39b2fbcb0e07c88258671257b5d
+fetch_source https://codeberg.org/sox_ng/sox_ng/releases/download/sox_ng-14.9.0.1/sox_ng-14.9.0.1.tar.gz 1575770fe22dbbed7e4bb96e9071815f0b289392
 
 CONFFLAGS=(
 --enable-replace ## install sox/play/rec/soxi compatibility names
