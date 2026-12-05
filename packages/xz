@@ -1,6 +1,6 @@
 #!/bin/bash
 
-fetch_source https://github.com/tukaani-project/xz/releases/download/v5.8.4/xz-5.8.4.tar.gz 121617cb43be0539b76384d3d6902a7469bdae86
+fetch_source https://github.com/tukaani-project/xz/releases/download/v5.8.5/xz-5.8.5.tar.gz a6ab68f4ef46c40840662ae4aea092f92add6521
 
 CONFFLAGS=(
 --disable-nls ## otherwise will try to link with gettext's libintl
