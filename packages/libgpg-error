@@ -1,6 +1,6 @@
 #!/bin/bash
 
-fetch_source https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.61.tar.bz2 ec35eea78798a0321986168ea28d55baccd5934b
+fetch_source https://gnupg.org/ftp/gcrypt/libgpg-error/libgpg-error-1.62.tar.bz2 fde1b3ac3dbbca3971069528d22e3627d67615c5
 
 CONFFLAGS=(
 --disable-nls    ## otherwise will try to link with gettext's libintl
