@@ -17,7 +17,7 @@ depends_on libgif
 ## opportunistic linking
 depends_on liblcms2
 
-fetch_source https://github.com/libvips/libvips/releases/download/v8.18.7/vips-8.18.7.tar.xz cd8c9726d8c41c97f99f4c4b67787e2913187884
+fetch_source https://github.com/libvips/libvips/releases/download/v8.19.0/vips-8.19.0.tar.xz 6519dff821fc27d95a4b430f9e8e379564c6f6ff
 
 do_unpack
 BUILDDIR="$SRCDIR"-build
