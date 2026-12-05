@@ -1,7 +1,7 @@
 #!/bin/bash
 
 ## lmdb 1.0 changes the on-disk format and cannot read 0.9 databases, stay on 0.9.x
-fetch_source https://git.openldap.org/openldap/openldap/-/archive/LMDB_0.9.37/openldap-LMDB_0.9.37.tar.gz 0e4f846f3d20aed549603285aee2c94f6c81b86d
+fetch_source https://github.com/openldap/openldap/archive/refs/tags/LMDB_0.9.38.tar.gz 9895be29df243b964e3d89df9b211fec7c68d26d
 
 FLAGS=(prefix="$PREFIX")
 [[ $OSTYPE == *darwin* ]] && FLAGS+=(SOEXT=.dylib)
