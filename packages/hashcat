@@ -4,7 +4,7 @@ depends_on zlib
 depends_on xz
 depends_on zstd
 
-fetch_source https://hashcat.net/files/hashcat-8.0.0.tar.gz e1264ce25fd0c1f3fcae4b31c795184af8772252
+fetch_source https://hashcat.net/files/hashcat-8.1.0.tar.gz a072876295ec41e7a8eadeb3b3b6d67646000006
 
 do_unpack
 pushd_src
@@ -12,6 +12,6 @@ pushd_src
 CFLAGS="${CFLAGS/-g/}" \
 make PREFIX="$PREFIX"
 make install PREFIX="$PREFIX"
-# Removed in 8.0.0; leaving it installed disables the module cache.
-rm -f "$PREFIX/share/hashcat/modules/module_72000.so"
+# Removed in 8.0.0 / 8.1.0; leaving them installed disables the module cache.
+rm -f "$PREFIX/share/hashcat/modules/module_72000.so" "$PREFIX/share/hashcat/modules/module_40080.so"
 popd_src
