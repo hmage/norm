@@ -1,6 +1,6 @@
 #!/bin/bash
 
-fetch_source https://sourceforge.net/projects/exiftool/files/Image-ExifTool-13.64.tar.gz/download 8889ff75016e6161017cf0a4512a62fe55e620aa Image-ExifTool-13.64.tar.gz
+fetch_source https://sourceforge.net/projects/exiftool/files/Image-ExifTool-13.65.tar.gz/download 13e99109d93625dfec000b83af2e66182c60b352 Image-ExifTool-13.65.tar.gz
 
 do_unpack
 pushd_src
