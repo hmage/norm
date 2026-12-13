@@ -7,7 +7,7 @@ depends_on libheif   ## common format saved by photo cameras
 depends_on libwebp   ## format served and owned by google
 depends_on libtiff   ## format often seen in some places
 
-fetch_source https://github.com/ImageMagick/ImageMagick/archive/7.1.2-36.tar.gz 089a74113d2c67d85a6d055fa0e2a73d6325e2cf
+fetch_source https://github.com/ImageMagick/ImageMagick/archive/7.1.2-38.tar.gz 230644ea1ce93260fb0fc196e54e6e588fae24c7
 
 CONFFLAGS=(
 --without-x   ## graphicsmagick is used most as library and command-line tool, GUI is not needed, if you need it, open an issue
