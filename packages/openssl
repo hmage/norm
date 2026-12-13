@@ -1,8 +1,8 @@
 #!/bin/bash
 
 ## don't use https to download openssl source because openssl might be too old to even establish a connection!
-fetch_source http://deb.debian.org/debian/pool/main/o/openssl/openssl_4.0.3+really4.1.0.orig.tar.gz 44d07584cca891b042c38478255228ac4bd379a6
-fetch_debian http://deb.debian.org/debian/pool/main/o/openssl/openssl_4.0.3+really4.1.0-1.debian.tar.xz db8652fea4bc4c8d6911cbe8289d3db62772a79c
+fetch_source http://distfiles.macports.org/openssl4/openssl-4.1.1.tar.gz 8d455710281dcd085fd08283e67d1cc63ba04893
+fetch_debian http://snapshot.debian.org/archive/debian/20261115T144420Z/pool/main/o/openssl/openssl_4.0.3+really4.1.0-1.debian.tar.xz db8652fea4bc4c8d6911cbe8289d3db62772a79c
 
 SSLCONFIG=(
 shared ## otherwise curl will fail to link on x64, since it builds with fPIC but openssl isn't
