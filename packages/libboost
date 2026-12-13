@@ -2,7 +2,7 @@
 
 BOOTSTRAP_WITHOUT_LIBRARIES=()
 
-fetch_source https://archives.boost.io/release/1.92.0/source/boost_1_92_0.tar.bz2 02f875f132abc4f20eecd95b26746c27b6ef25c4
+fetch_source https://archives.boost.io/release/1.93.0/source/boost_1_93_0.tar.bz2 7d4a5353f7ba48ca85ed83d40e1b4bc018daaa8e
 
 BOOTSTRAP_ARGS=(
 --prefix="$PREFIX"
@@ -57,7 +57,6 @@ if [[ ${#BOOTSTRAP_WITHOUT_LIBRARIES[@]} -gt 0 ]]; then
 fi
 set -x
 ./bootstrap.sh "${BOOTSTRAP_ARGS[@]}"
-./b2 "${BOOST_ARGS[@]}"
-./b2 "${BOOST_ARGS[@]}" install
+./b2 -a "${BOOST_ARGS[@]}" install
 set +x
 popd_src
