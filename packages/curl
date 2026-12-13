@@ -3,7 +3,7 @@
 [[ $OSTYPE != *darwin* ]] && depends_on zlib    ## commonly seen, osx provides the library
 depends_on openssl ## https support, SecureTransport removed in curl 8.18
 
-fetch_source https://github.com/curl/curl/releases/download/curl-8_23_0/curl-8.23.0.tar.gz dde79cd20f6b0d6dc7f4dcc3dd71c472fc2ebcee
+fetch_source https://github.com/curl/curl/releases/download/curl-8_24_0/curl-8.24.0.tar.gz d2761afde3874cb4b756d5692eff5120630f3b62
 
 CONFFLAGS=(
 --disable-ldap ## curl is usually a web fetcher, if you need ldap, open an issue
