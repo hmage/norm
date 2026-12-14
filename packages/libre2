@@ -3,6 +3,6 @@
 needs_tool cmake
 depends_on libabsl
 
-fetch_source https://github.com/google/re2/archive/2025-11-05.tar.gz f9620b63e5b0887f25b13b730176e495d246def4
+fetch_source https://github.com/google/re2/releases/download/2026-12-08/re2-2026-12-08.tar.gz 380587527ee6100a08d84c6325c84061a92ec039
 
 do_unpack_compile
