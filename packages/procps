@@ -5,7 +5,7 @@
 needs_tool pkg-config ## to find libncurses
 depends_on libncurses
 
-fetch_source https://downloads.sourceforge.net/procps-ng/Production/procps-ng-4.0.7.tar.xz 5cf7e89a7939ad77a95e8f39b5b0a5bdf6559f4d
+fetch_source https://downloads.sourceforge.net/procps-ng/Production/procps-ng-4.0.8.tar.xz 3445cefcae6f6ced615dbe6b556a1aa30dc31f2d
 
 OURNAME=`basename "${BASH_SOURCE[0]}"` ## get our filename, it could be a library name
 
