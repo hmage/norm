@@ -14,9 +14,10 @@ pushd_src
 CPPFLAGS="$CPPFLAGS -I$ESCAPED_PREFIX/include/ncurses" \
 do_auto_configure
 if [[ $OURNAME == watch ]]; then
-    make watch
-    install "watch" "$PREFIX/bin/watch"
-    install "watch.1" "$PREFIX/share/man/man1/watch.1"
+    make src/watch
+    install "src/watch" "$PREFIX/bin/watch"
+    mkdir -p "$PREFIX/share/man/man1"
+    install -m 644 "man/watch.1" "$PREFIX/share/man/man1/watch.1"
 else
     do_make_and_install
 fi
