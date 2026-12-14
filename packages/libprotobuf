@@ -3,7 +3,7 @@
 [[ $OSTYPE != *darwin* ]] && depends_on zlib ## enables GzipInputStream, osx provides the library
 depends_on libabsl
 
-fetch_source https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protobuf-36.2.tar.gz 14e42e043e659d04ac2274f0a1a6589b7e258bf3
+fetch_source https://github.com/protocolbuffers/protobuf/releases/download/v37.0/protobuf-37.0.tar.gz 9f612d22b833934f72466bac13507cdb9f26a8e4
 
 do_unpack
 pushd_src
