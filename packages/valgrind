@@ -2,7 +2,7 @@
 
 [[ $OSTYPE == *darwin* ]] && log "valgrind has very weak support for darwin, refusing to build" && false
 
-fetch_source https://sourceware.org/pub/valgrind/valgrind-3.28.0.tar.bz2 ed9297806b5d35ef3e885ca5efbe507a66b37007
+fetch_source https://sourceware.org/pub/valgrind/valgrind-3.28.1.tar.bz2 3013241f96beb9ac59525c5ce7792c8d2131f0a4
 
 ## -march=native emits BMI2 instructions that the x86 engine cannot execute.
 CPPFLAGS="${CPPFLAGS/-march=native/}" \
