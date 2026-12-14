@@ -16,7 +16,7 @@ if [[ $OSTYPE != *darwin* ]]; then
 	depends_on libreadline ## readline module, osx apparently provides one
 fi
 
-fetch_source https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tar.xz 3b5a18f2fbd55c502ef42ad2427090e13dbe3d06
+fetch_source https://www.python.org/ftp/python/3.15.3/Python-3.15.3.tar.xz 4ced62f95092cec1fa496205e6f7d12047e3ee86
 
 CONFFLAGS=(
 --enable-shared              ## otherwise python extensions fail to load
