@@ -2,6 +2,6 @@
 
 depends_on libevent
 
-fetch_source http://memcached.org/files/memcached-1.6.46.tar.gz f13f92773e31d21bb5a30895bd9cb0542d1732ec
+fetch_source https://www.memcached.org/files/memcached-1.6.47.tar.gz e1984c72dc641ababf811534919964beae55e56e
 
 do_unpack_compile
