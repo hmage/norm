@@ -2,6 +2,6 @@
 
 depends_on libgpg-error
 
-fetch_source https://gnupg.org/ftp/gcrypt/libksba/libksba-1.9.1.tar.bz2 12208373c9f3fe624019d93faa7d02c19f4a71ee
+fetch_source https://gnupg.org/ftp/gcrypt/libksba/libksba-1.9.2.tar.bz2 1497507924e97df73437ad842b52de9e28c0493d
 
 do_unpack_compile
