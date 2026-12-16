@@ -1,6 +1,18 @@
 #!/bin/bash
 
-fetch_source https://download.sourceforge.net/rhash/1.4.6/rhash-1.4.6-src.tar.gz b97afef14dd2a6fe62ab53f5e82fa600862282bf
+fetch_source https://download.sourceforge.net/rhash/1.4.7/rhash-1.4.7-src.tar.gz 41e4e2ee8c998736111d3bd2f3a8c50f8bbcd3d5
 
 do_unpack
+## 1.4.7 uses the dylib symlink as a directory in the macOS install name.
+[[ $OSTYPE == *darwin* ]] && do_patch_inline <<'EOF'
+--- a/configure
++++ b/configure
+@@ -859,5 +859,5 @@
+ elif darwin; then
+   LIBRHASH_SH_CFLAGS="-fpic"
+-  LIBRHASH_SH_LDFLAGS='-dynamiclib -Wl,-install_name,$(LIBRHASH_SO_MAJ)/$@'
++  LIBRHASH_SH_LDFLAGS='-dynamiclib -Wl,-install_name,$(LIBDIR)/$(LIBRHASH_SO_MAJ)'
+ else
+   LIBRHASH_SH_CFLAGS="-fPIC"
+EOF
 do_compile
