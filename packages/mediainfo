@@ -2,7 +2,7 @@
 
 [[ $OSTYPE != *darwin* ]] && depends_on zlib ## for deflated chunks, osx provides the library
 
-fetch_source https://mediaarea.net/download/binary/mediainfo/26.10/MediaInfo_CLI_26.10_GNU_FromSource.tar.xz 8ea53395ef5f69a6b9a3528c1af6c1562618a8bc
+fetch_source https://mediaarea.net/download/binary/mediainfo/26.12/MediaInfo_CLI_26.12_GNU_FromSource.tar.xz c95907d6475a96eabe44812fbad68e97afc30fd5
 
 do_unpack
 OLD="$SRCDIR"
