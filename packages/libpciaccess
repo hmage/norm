@@ -4,7 +4,7 @@
 
 depends_on meson ninja
 
-fetch_source https://www.x.org/releases/individual/lib/libpciaccess-0.19.tar.xz 4f83983d96d113ffebbc493715ee71a79ee24136
+fetch_source https://www.x.org/releases/individual/lib/libpciaccess-0.19.1.tar.xz 0f322910066ac4984dad6fc55aff3ceef513e7eb
 
 do_unpack
 pushd_src
