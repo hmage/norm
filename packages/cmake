@@ -1,6 +1,6 @@
 #!/bin/bash
 
-fetch_source https://github.com/Kitware/CMake/releases/download/v4.5.1/cmake-4.5.1.tar.gz be16bb43924dc89a54cba9fd33d4706dd61cb7df
+fetch_source https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2.tar.gz aba5c12faf081b1d0551a3d406109e5251c4c305
 
 CONFFLAGS=(
 --parallel="${NUMJOBS}" ## their ./configure compiles mini-cmake to compile full cmake later, defaults to 1 parallel
