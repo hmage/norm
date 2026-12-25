@@ -17,7 +17,7 @@ depends_on glib
 depends_on libsdl2 ## for GUI
 needs_tool ninja ## for building
 
-fetch_source https://download.qemu.org/qemu-11.1.4.tar.xz b66b39a09cc275b9baf1ff51c5c9c5851554f970
+fetch_source https://download.qemu.org/qemu-11.2.0.tar.xz 664aa610a1c561e57bc7cdfa6d1c34b84adca01a
 
 CONFFLAGS=(
 --python="$QEMU_PYTHON" ## select Python with tomllib/tomli for QEMU mkvenv
