@@ -8,7 +8,7 @@ depends_on libtool
 needs_tool pod2man
 needs_tool autoconf automake
 
-fetch_source https://github.com/ckolivas/lrzip/archive/v0.7.3/lrzip-0.7.3.tar.gz bfc4bd269fb1b0f5ccb5c2017c1ee8426297fa33
+fetch_source https://github.com/ckolivas/lrzip/archive/v0.7.4/lrzip-0.7.4.tar.gz 9ea65c6bc27db9a7ca28c8d0da06a15726b040d7
 
 do_unpack
 do_autoreconf
