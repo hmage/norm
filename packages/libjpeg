@@ -2,7 +2,7 @@
 
 needs_tool cmake
 
-fetch_source https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.1/libjpeg-turbo-3.2.1.tar.gz 8713ea9302966e47c639c3efbad9cff3ba9e8868
+fetch_source https://github.com/libjpeg-turbo/libjpeg-turbo/releases/download/3.2.2/libjpeg-turbo-3.2.2.tar.gz 2623d1eddde01001b4983b7cca49d397a2c4dc46
 
 do_unpack
 ## some programs define JPEG_INTERNALS and fail to compile since by default it's not added by this fork of libjpeg
