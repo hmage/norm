@@ -3,7 +3,7 @@
 depends_on libgdbm ## opportunistic linking
 depends_on libdb   ## opportunistic linking
 
-fetch_source https://www.cpan.org/src/5.0/perl-5.45.5.tar.gz 8abebb882e08580b9a8c03eb85ce78c8bceda7fb
+fetch_source https://www.cpan.org/src/5.0/perl-5.45.6.tar.gz 985242599993c2a1d3c11f0025bfc812671513aa
 
 do_unpack
 pushd_src
