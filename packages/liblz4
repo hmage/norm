@@ -1,6 +1,6 @@
 #!/bin/bash
 
-fetch_source https://github.com/lz4/lz4/releases/download/v1.11.1/lz4-1.11.1.tar.gz 1cf282891e007783ba9190a526695308c5970ee2
+fetch_source https://github.com/lz4/lz4/releases/download/v1.12.0/lz4-1.12.0.tar.gz 8c9b8426a7511eef9f6a65b5f2459c01ed999575
 
 do_unpack
 pushd_src
