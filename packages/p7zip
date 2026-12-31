@@ -1,6 +1,6 @@
 #!/bin/bash
 
-fetch_source https://github.com/ip7z/7zip/releases/download/26.06/7z2606-src.tar.xz d616cf1b23c24d1b35712a09e57cc7b62b5c1ac2
+fetch_source https://github.com/ip7z/7zip/releases/download/26.07/7z2607-src.tar.xz cf5a4bf530c12f0bccf9699b5f66f9c226d7e427
 
 do_unpack "$TARNAME" --strip-components 0
 
