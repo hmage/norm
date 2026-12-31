@@ -2,5 +2,5 @@
 
 needs_tool m4
 
-fetch_source https://github.com/westes/flex/releases/download/v2.7.26/flex-2.7.26.tar.gz 1f2bd45a9afe252db5f06c01b4b59b128e1be5e3
+fetch_source https://github.com/westes/flex/releases/download/v2.7.27/flex-2.7.27.tar.gz 2d384128f6b7a72eee2c70afe6cade943ecac991
 do_unpack_compile
