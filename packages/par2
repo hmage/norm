@@ -2,7 +2,7 @@
 
 needs_tool cmake
 
-fetch_source https://github.com/Parchive/par2cmdline/releases/download/v2.0.0/par2cmdline-2.0.0.tar.gz 857acdd4c45f61f72d905fe1bed19e9fc64f5cc5
+fetch_source https://github.com/Parchive/par2cmdline/releases/download/v2.1.0/par2cmdline-2.1.0.tar.gz 97971d75e4573732021c24efbdc47d5806f304a6
 
 do_unpack
 do_compile_outside
