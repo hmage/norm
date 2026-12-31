@@ -2,7 +2,7 @@
 
 depends_on libgmp
 
-fetch_source https://libisl.sourceforge.io/isl-0.28.tar.xz bf3ae963297cd2f58e9981cbe801fe62f89b4fe2
+fetch_source https://libisl.sourceforge.io/isl-0.28.1.tar.xz a75a4db295b282482b724ea537b318917feb1d69
 
 CPPFLAGS="${CPPFLAGS/-march=native/}" \
 do_unpack_compile
