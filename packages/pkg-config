@@ -1,6 +1,6 @@
 #!/bin/bash
 
-fetch_source http://distfiles.dereferenced.org/pkgconf/pkgconf-3.0.11.tar.xz b8e1bf899bac6fe46499e01f1c5d1710ff12f469
+fetch_source http://distfiles.dereferenced.org/pkgconf/pkgconf-3.0.12.tar.xz 6f71ca53636c29ef8aabb68ce86a0a8fd622ff08
 
 do_unpack
 
