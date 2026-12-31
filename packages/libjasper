@@ -2,7 +2,7 @@
 
 needs_tool cmake
 
-fetch_source https://github.com/jasper-software/jasper/archive/version-4.2.9.tar.gz c57ec2ba91d110515b6d865eb4fb61ca3d51987a
+fetch_source https://github.com/jasper-software/jasper/archive/version-4.3.1.tar.gz 117c330a2930714185cdc4c50cd0947d03ac5f9e
 
 CONFFLAGS=(
 -DJAS_ENABLE_DOC=OFF
