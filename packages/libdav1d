@@ -4,7 +4,7 @@ depends_on meson
 depends_on ninja
 depends_on nasm
 
-fetch_source https://code.videolan.org/videolan/dav1d/-/archive/1.5.5/dav1d-1.5.5.tar.bz2 8d71a3aa910f74c8d0c420b87b2e2191a51147ea
+fetch_source https://code.videolan.org/videolan/dav1d/-/archive/1.6.0/dav1d-1.6.0.tar.bz2 952cf647d9ec74db7c423eb61585e35c42b835e2
 
 do_unpack
 BUILDDIR="$SRCDIR"-build
